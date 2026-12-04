@@ -5,8 +5,7 @@ El `localStorage` solo guarda el token JWT (y el nombre para el saludo).
 
 ## Cómo ejecutarla
 1. Levanta primero la API (ver el README del repositorio del back-end).
-2. Revisa `js/config.js`: la variable `API_URL` debe apuntar a tu API (por defecto `http://localhost:3000`).
-3. Abre la carpeta con la extensión **Live Server** de VS Code (clic derecho en `index.html` > Open with Live Server), o con `npx serve .`.
+2. Abre la carpeta con la extensión **Live Server** de VS Code (clic derecho en `index.html` > Open with Live Server), o con `npx serve .`.
 
 ## Funciones
 - Registro, inicio y cierre de sesión (`index.html`).
