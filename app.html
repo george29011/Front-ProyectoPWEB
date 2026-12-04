@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estudiantes - CRUD</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="contenedor">
+    <div class="tarjeta barra">
+      <h1 id="saludo" style="margin:0">Estudiantes</h1>
+      <button id="btn-salir" class="secundario" style="margin:0">Cerrar sesión</button>
+    </div>
+
+    <div class="tarjeta">
+      <h2 id="titulo-form">Nuevo estudiante</h2>
+      <form id="form-estudiante" novalidate>
+        <input type="hidden" name="id">
+        <label>Nombre</label>
+        <input type="text" name="nombre">
+        <span class="error" data-error="nombre"></span>
+        <label>Correo</label>
+        <input type="email" name="correo">
+        <span class="error" data-error="correo"></span>
+        <label>Carrera</label>
+        <input type="text" name="carrera">
+        <span class="error" data-error="carrera"></span>
+        <label>Semestre</label>
+        <input type="number" name="semestre">
+        <span class="error" data-error="semestre"></span>
+        <span class="error" data-error="general"></span>
+        <button type="submit" id="btn-guardar">Guardar</button>
+        <button type="button" id="btn-cancelar" class="secundario oculto">Cancelar</button>
+      </form>
+      <div id="alerta" class="alerta"></div>
+    </div>
+
+    <div class="tarjeta">
+      <h2>Listado</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Nombre</th><th>Correo</th><th>Carrera</th><th>Sem.</th><th>Acciones</th></tr>
+        </thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/sesion.js"></script>
+  <script src="js/services/estudiantes.service.js"></script>
+  <script src="js/pages/errores.js"></script>
+  <script src="js/pages/app.page.js"></script>
+</body>
+</html>

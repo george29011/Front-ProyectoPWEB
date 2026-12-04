@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f2f4f8; margin: 0; color: #222; }
+.contenedor { max-width: 900px; margin: 30px auto; padding: 0 16px; }
+.tarjeta { background: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin-bottom: 20px; }
+h1, h2 { margin-top: 0; }
+label { display: block; margin-top: 12px; font-weight: bold; font-size: 14px; }
+input { width: 100%; padding: 9px; margin-top: 4px; border: 1px solid #bbb; border-radius: 6px; }
+input.invalido { border-color: #c62828; }
+.error { color: #c62828; font-size: 13px; min-height: 16px; display: block; margin-top: 3px; }
+button { padding: 9px 16px; border: 0; border-radius: 6px; background: #1565c0; color: #fff; cursor: pointer; margin-top: 14px; }
+button.secundario { background: #757575; }
+button.peligro { background: #c62828; }
+button.chico { padding: 5px 9px; margin: 0 2px; font-size: 13px; }
+.alerta { padding: 10px; border-radius: 6px; margin-top: 12px; display: none; }
+.alerta.ok { background: #e8f5e9; color: #2e7d32; display: block; }
+.alerta.mal { background: #ffebee; color: #c62828; display: block; }
+.barra { display: flex; justify-content: space-between; align-items: center; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; font-size: 14px; }
+.pestanas button { margin-top: 0; background: #e0e0e0; color: #222; }
+.pestanas button.activa { background: #1565c0; color: #fff; }
+.oculto { display: none; }
